@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Atmos - Weather Forecast</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header>
+            <h2>atmos<span>.</span></h2>
+            <p>WEATHER, WHEREVER YOU ARE</p>
+        </header>
+
+        <section class="intro">
+            <p class="eyebrow">YOUR DAILY FORECAST</p>
+
+            <h1>
+                Look outside.<br>
+                <em>Plan ahead.</em>
+            </h1>
+
+            <p>Clear skies or cloudy days, know what's coming.</p>
+        </section>
+
+        <form id="searchForm">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter a city (e.g. Mumbai)"
+                value="Mumbai"
+                required
+            >
+
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="status" role="status">Loading weather...</p>
+
+        <section id="current" class="current hidden"></section>
+
+        <section id="forecast" class="forecast hidden">
+            <h2>Next five days</h2>
+            <div id="days" class="days"></div>
+        </section>
+
+        <footer>
+            Weather data by Open-Meteo
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
